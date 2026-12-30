@@ -13,11 +13,6 @@
   --font-display: var(--font-fraunces);
 }
 
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 7rem;
-}
-
 body {
   background: var(--color-cream);
   color: var(--color-plum);
@@ -29,12 +24,6 @@ body {
   outline-offset: 3px;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
-
 @layer components {
   .display {
     font-family: var(--font-display), Georgia, serif;
@@ -43,8 +32,7 @@ body {
     text-wrap: balance;
   }
 
-  .btn-primary,
-  .btn-secondary {
+  .btn-primary {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -61,33 +49,5 @@ body {
 
   .btn-primary:hover {
     background: var(--color-plum);
-  }
-
-  .btn-secondary {
-    border: 1px solid var(--color-plum);
-  }
-
-  .btn-secondary:hover {
-    background: var(--color-sand);
-  }
-
-  .field {
-    display: grid;
-    gap: 0.5rem;
-    align-content: start;
-    font-weight: 500;
-  }
-
-  .field input,
-  .field select,
-  .field textarea {
-    width: 100%;
-    min-height: 3rem;
-    border: 1px solid #a8909c;
-    border-radius: 0.75rem;
-    background: white;
-    padding: 0.75rem 1rem;
-    font-size: 1rem;
-    font-weight: 400;
   }
 }

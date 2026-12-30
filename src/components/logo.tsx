@@ -12,10 +12,10 @@ export function Mark({ className }: { className?: string }) {
   );
 }
 
-export function Logo({ className = "" }: { className?: string }) {
+export function Logo({ markClassName = "text-clay" }: { markClassName?: string }) {
   return (
-    <span className={`inline-flex items-center gap-2.5 ${className}`}>
-      <Mark className="h-9 w-auto text-clay" />
+    <span className="inline-flex items-center gap-2.5">
+      <Mark className={`h-9 w-auto ${markClassName}`} />
       <span className="text-lg tracking-[0.18em]">OREESHA</span>
     </span>
   );

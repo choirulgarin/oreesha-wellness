@@ -2,5 +2,5 @@ import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [{ url: SITE.url }, { url: `${SITE.url}/penginapan` }];
+  return [{ url: SITE.url }];
 }

@@ -11,7 +11,7 @@ const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], sty
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Oreesha Wellness | Spa & pijat ibu, bayi, dan anak ke rumah di Tuban",
+    default: "Pricelist Akupunktur | Oreesha Wellness Tuban",
     template: "%s | Oreesha Wellness",
   },
   description: SITE.description,
