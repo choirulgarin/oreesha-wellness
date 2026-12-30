@@ -1,10 +1,13 @@
+/** Domain production dari Vercel, supaya canonical dan gambar share ikut domain yang aktif. */
+const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+
 /**
  * Satu sumber data untuk seluruh situs.
  * Ganti harga, jam, atau nomor di sini saja; semua halaman ikut berubah.
  */
 export const SITE = {
   name: "Oreesha Wellness",
-  url: "https://oreesha-wellness.vercel.app",
+  url: productionHost ? `https://${productionHost}` : "http://localhost:3000",
   description:
     "Spa dan pijat home service di Tuban untuk perempuan, ibu hamil, ibu pasca melahirkan, bayi, dan anak. Terapis perempuan datang ke rumah dengan perlengkapan sendiri.",
   whatsapp: "628884903506",
