@@ -35,7 +35,9 @@ export default function PricelistPage() {
         <Mark className="pointer-events-none absolute -right-16 top-0 w-60 text-plum-soft md:left-[calc(50%+14rem)] md:right-auto md:w-80" />
         <div className="relative mx-auto max-w-3xl px-5 pb-10 pt-14 md:px-8 md:pb-14 md:pt-20">
           <h1 className="display text-6xl md:text-8xl">Akupunktur</h1>
-          <p className="mt-4 max-w-sm text-lg text-sand">Pilih harga untuk booking lewat WhatsApp.</p>
+          <p className="mt-4 max-w-sm text-lg text-sand">
+            Pilih harga untuk booking lewat WhatsApp. Semua harga belum termasuk transport.
+          </p>
         </div>
       </section>
 
